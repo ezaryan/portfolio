@@ -179,6 +179,12 @@ const certifications = [
     issuer: "NPTEL",
     file: "/english.pdf"
   },
+  {
+    number: "07",
+    title: "Google Analytics Certification",
+    issuer: "Google",
+    file: "/aryan_pagar_google_analytics.pdf"
+  },
 ];
 
 // ================================
