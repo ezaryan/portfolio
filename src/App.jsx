@@ -1369,7 +1369,7 @@ useEffect(() => {
         </div>
 
         <div className="rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-neutral-300">
-          CGPA 7.10 / 10
+          CGPA 6.89 / 10
         </div>
       </div>
 
